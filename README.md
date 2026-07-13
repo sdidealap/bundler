@@ -14,12 +14,14 @@ Kifejezetten webfejlesztők számára készült, hogy egy teljes projekt vagy an
 
 ## Használat
 
-1. Indítsd el a `Bundler.bat` fájlt.
-2. Adj hozzá fájlokat vagy mappákat.
-3. (Opcionális) Válaszd ki a kimeneti mappát.
-4. (Opcionális) Adj nevet a bundle fájlnak.
-5. Kattints a **Bundle készítése** gombra.
-6. A létrejött bundle fájlt töltsd fel ChatGPT-be vagy más AI eszközbe.
+1. Töltsd le a legfrissebb verziót: https://github.com/sdidealap/bundler/releases/latest
+2. Csomagold ki.
+3. Indítsd el a `Bundler.bat` fájlt.
+4. Adj hozzá fájlokat vagy mappákat.
+5. (Opcionális) Válaszd ki a kimeneti mappát.
+6. (Opcionális) Adj nevet a bundle fájlnak.
+7. Kattints a **Bundle készítése** gombra.
+8. A létrejött bundle fájlt töltsd fel ChatGPT-be vagy más AI eszközbe.
 
 ## Követelmények
 
